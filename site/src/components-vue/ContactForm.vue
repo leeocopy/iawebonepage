@@ -61,8 +61,8 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <defs>
                   <linearGradient id="iconGrad1" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#5C48B1"/>
-                    <stop offset="1" stop-color="#52AFDA"/>
+                    <stop stop-color="#1E5BFF"/>
+                    <stop offset="1" stop-color="#1848CC"/>
                   </linearGradient>
                 </defs>
                 <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
@@ -91,8 +91,8 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <defs>
                   <linearGradient id="iconGrad2" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#5C48B1"/>
-                    <stop offset="1" stop-color="#52AFDA"/>
+                    <stop stop-color="#1E5BFF"/>
+                    <stop offset="1" stop-color="#1848CC"/>
                   </linearGradient>
                 </defs>
                 <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
@@ -118,8 +118,8 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#iconGrad3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <defs>
                   <linearGradient id="iconGrad3" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#5C48B1"/>
-                    <stop offset="1" stop-color="#52AFDA"/>
+                    <stop stop-color="#1E5BFF"/>
+                    <stop offset="1" stop-color="#1848CC"/>
                   </linearGradient>
                 </defs>
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.64 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.55 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.9-.9a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -334,9 +334,9 @@ function submit() {
 .form-col {
   border-radius: 26px;
   box-shadow:
-    0 0 0 1px rgba(92, 72, 177, 0.12),
-    0 0 40px rgba(92, 72, 177, 0.10),
-    0 0 80px rgba(82, 175, 218, 0.07);
+    0 0 0 1px rgba(30, 91, 255, 0.12),
+    0 0 40px rgba(30, 91, 255, 0.10),
+    0 0 80px rgba(24, 72, 204, 0.07);
 }
 
 
@@ -363,7 +363,7 @@ function submit() {
   width: 40px;
   height: 40px;
   border-radius: 10px;
-  background: rgba(92, 72, 177, 0.07);
+  background: rgba(30, 91, 255, 0.07);
   flex-shrink: 0;
 }
 
@@ -375,8 +375,8 @@ function submit() {
   font-size: 0.8125rem;
   font-weight: 500;
   font-family: var(--font-sans);
-  color: var(--brand-3);
-  border: 1px solid var(--brand-3);
+  color: var(--brand-2);
+  border: 1px solid var(--brand-2);
   border-radius: 9999px;
   padding: 0.3rem 0.875rem;
   background: transparent;

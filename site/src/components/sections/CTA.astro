@@ -7,7 +7,7 @@ import Button from '../ui/Button.astro';
   <div class="max-w-[1100px] mx-auto px-4 sm:px-6">
     
     <!-- CTA Banner Card -->
-    <div class="cta-card relative overflow-hidden rounded-[28px] bg-white shadow-[0_8px_40px_rgba(15,23,42,0.10)] text-center px-6 sm:px-12 md:px-20 py-14 md:py-20 reveal">
+    <div class="cta-card relative overflow-hidden rounded-[28px] bg-[var(--band-bg)] text-[var(--band-text)] shadow-[0_16px_40px_rgba(11,21,48,0.12)] text-center px-6 sm:px-12 md:px-20 py-14 md:py-20 reveal">
       
       <!-- ===== Decorative Ribbons (left + right) ===== -->
       <!-- Left ribbon -->
@@ -92,16 +92,16 @@ import Button from '../ui/Button.astro';
 
       <!-- ===== Main Content (z-10, above decorations) ===== -->
       <div class="relative z-10 max-w-xl mx-auto">
-        <span class="pill inline-flex mb-6">🎁 Gratuit</span>
+        <span class="pill inline-flex mb-6 text-white border-white/20 bg-white/5">🎁 Gratuit</span>
         
         <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold font-sans tracking-tight mb-5 leading-tight">
           {audit.title}
         </h2>
         
-        <p class="text-base md:text-lg text-[var(--text-muted)] leading-relaxed mb-3 max-w-lg mx-auto">
+        <p class="text-base md:text-lg text-[var(--band-muted)] leading-relaxed mb-3 max-w-lg mx-auto">
           {audit.paragraph}
         </p>
-        <p class="text-sm text-[var(--text-muted)] mb-10 italic">
+        <p class="text-sm text-[var(--band-muted)] mb-10 italic">
           {audit.subtext}
         </p>
 
@@ -117,9 +117,9 @@ import Button from '../ui/Button.astro';
           </svg>
         </Button>
 
-        <p class="mt-8 text-sm text-[var(--text-muted)]">
+        <p class="mt-8 text-sm text-[var(--band-muted)]">
           Ou par email :
-          <a href={`mailto:${audit.email}`} class="text-[var(--brand)] font-medium underline hover:no-underline ml-1">
+          <a href={`mailto:${audit.email}`} class="text-[#3291ff] font-medium underline hover:no-underline ml-1">
             {audit.email}
           </a>
         </p>
